@@ -178,28 +178,36 @@ article{
     align-items: center;
     justify-content: center;
     gap: 30px;
+    width: 100%;
+    height: 40%;
 }
 
 .sobreCard{
+    transition: 0.2s ease-in-out;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    width: 250px;
-    height: 350px;
+    width: 30%;
+    height: 100%;
     border: 5px solid #4F0C00;
     border-radius: 24px;
     gap: 30px;
 }
 
+.sobreCard:hover{
+    transition: 0.2s ease-in-out;
+    transform: translateY(-5%);
+}
+
 .sobreCard img{
-    width: 70%;
+    width: 60%;
 }
 
 .sobreCard h2{
     text-align: center;
     color: #4F0C00;
-    font-size: clamp(28px, 2vw, 80%);
+    font-size: 1.8vw;
 }
 
 .cardImageDiv{
@@ -239,6 +247,7 @@ article{
 }
 
 .funcionarioCard{
+    transition: 0.2s ease-in-out;
     padding: 1%;
     border: #4F0C00 8px solid;
     width: 18%;
@@ -249,6 +258,11 @@ article{
     align-items: center;
     justify-content: center;
     gap: 10px;
+}
+
+.funcionarioCard:hover{
+    transition: 0.2s ease-in-out;
+    transform: translateY(-5%);
 }
 
 .funcionarioFotoDiv{
@@ -304,7 +318,7 @@ article{
 
 .funcionarioDescricaoDiv p{
     text-align: center;
-    font-size: 1vw;
+    font-size: 0.9vw;
 }
 
 #produtos{
@@ -330,7 +344,7 @@ article{
 
 .destaqueCard{
     background-color: white;
-    width: 45%;
+    width: 40%;
     height: 80%;
     border-radius: 10px;
     display: flex;
@@ -348,6 +362,7 @@ article{
 .destaqueCard img{
     border-radius: 5px;
     max-width: 100%;
+    max-height: 90%;
 }
 
 .destaqueDetalhes{
@@ -358,23 +373,16 @@ article{
 }
 
 .destaqueNome{
-    width: 100%;
-    height: 30%;
-}
-
-.destaqueNome h2{
-    font-size: 2vw;
+    max-width: 90%;
+    font-size: 1.3cqw;
+    height: 20%;
 }
 
 .destaqueDescricao{
-    height: 15%;
-    display: flex;
-    justify-content: flex-start;
-}
-
-.destaqueDescricao p{
+    max-width: 90%;
     color: #626262;
-    font-size: 0.8vw;
+    font-size: 0.7cqw;
+    height: 20%;
 }
 
 .destaquePreco{
@@ -408,7 +416,7 @@ article{
 }
 
 .backGroundCompra h2{
-    font-size: 1.5vw;
+    font-size: 1.2vw;
     text-align: center;
 }
 
@@ -675,6 +683,8 @@ footer{
     text-decoration: none;
     font-size: 1.3vw;
     font-weight: bold;
+    border: none;
+    outline: none;
 }
 
 #footerInfos a:hover{
@@ -687,4 +697,6 @@ footer{
     width: 100%;
     text-align: center;
     color: #E1B592;
+    border: none;
+    outline: none;
 }
