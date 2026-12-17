@@ -3,7 +3,7 @@
 
 html {
   scroll-behavior: smooth;
-  height: 100vh;
+  height: 100dvh;
   width: 100%;
 }
 
@@ -25,7 +25,7 @@ body{
     z-index: 1000;
     background-color: white;
     width: 100%;
-    height: 8vh;
+    height: 8dvh;
 
     display: flex;
 
@@ -43,6 +43,7 @@ body{
     transition: 0.1s ease-in-out;
     text-decoration: none;
     color: black;
+    text-align: center;
 }
 
 #navBar a:hover{
@@ -60,6 +61,10 @@ body{
     transition: 0.1s ease-in-out;
     transform: scale(1.05);
     cursor: pointer;
+}
+
+.topicsMidNavBar{
+    display: none;
 }
 
 #topicsNavbar{
@@ -95,7 +100,7 @@ body{
 }
 
 article{
-    height: 100vh;
+    height: 100dvh;
     width: 100vw;
     display: flex;
 }
@@ -657,7 +662,7 @@ article{
 
 footer{
     width: 100vw;
-    height: 10vh;
+    height: 10dvh;
     display: flex;
     flex-direction: column;
     background-color: #4F0C00;
@@ -699,4 +704,161 @@ footer{
     color: #E1B592;
     border: none;
     outline: none;
+}
+
+@media (max-width:768px){
+    #navBar{
+        justify-content: center;
+        padding: 0 20px;
+    }
+
+    #topicsNavbar{
+        display: none;
+    }
+
+    .topicsMidNavBar{
+        display: flex;
+        width: 50%;
+        height: 100%;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .topicsMidNavBar a{
+        font-size: 3.3vw;
+    }
+
+    #topicsLeftMidNavBar{
+        padding: 0 30px 0 0;
+    }
+
+    #topicsRightMidNavBar{
+        padding: 0 0 0 30px;
+    }
+
+    #headerLogo{
+        position: absolute;
+        width: 10%;
+    }
+
+    #socialNavbar{
+        display: none;
+    }
+
+    #slogan{
+        flex-direction: column;
+    }
+
+    #brownieMain{
+        width: 100%;
+        height: 50%;
+    }
+
+    #slogan div{
+        width: 100%;
+        height: 50%;
+    }
+
+    #slogan div img{
+        width: 40%;
+    }
+
+    #sloganTitle{
+        font-size: 5vw;
+    }
+
+    #sobre{
+        background-color: #E1B592;
+        flex-direction: column;
+    }
+
+    #sobreLeft{
+        width: 100%;
+        height: 50%;
+    }
+
+    #sobreLeft img{
+        width: 60%;
+    }
+
+    #sobreLeft div{
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #sobreLeft div h1{
+        color: #4F0C00;
+        font-size: 4.5vw;
+        margin-bottom: 30px;
+        font-weight: bold;
+    }
+
+    #sobreLeft div p{
+        font-size: 1.5vw;
+
+    }
+
+    #sobreRight{
+        width: 100%;
+        height: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .cardsSection{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        width: 100%;
+        height: 40%;
+    }
+
+    .sobreCard{
+        transition: 0.2s ease-in-out;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        width: 30%;
+        height: 100%;
+        border: 5px solid #4F0C00;
+        border-radius: 24px;
+        gap: 30px;
+    }
+
+    .sobreCard:hover{
+        transition: 0.2s ease-in-out;
+        transform: translateY(-5%);
+    }
+
+    .sobreCard img{
+        width: 60%;
+    }
+
+    .sobreCard h2{
+        text-align: center;
+        color: #4F0C00;
+        font-size: 1.8vw;
+    }
+
+    .cardImageDiv{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 50%;
+    }
+
+    .cardTextDiv{
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 20%;
+    }
 }
